@@ -1,0 +1,12 @@
+Entrega del Módulo 9
+
+Se adjunta el repositorio GitHub correspondiente al módulo 9, el cual contiene:
+
+- programa en Python que consulta la PokeAPI
+- uso de la biblioteca requests
+- manejo de errores de red y respuestas JSON
+- lógica para resolver todas las preguntas solicitadas
+- archivo README con instrucciones de instalación y ejecución
+
+Enlace del repositorio:
+[AQUI PEGAS TU LINK DE GITHUB]
